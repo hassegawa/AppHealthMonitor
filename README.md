@@ -68,9 +68,11 @@ Use o código com cuidado.
 
 ```
 
-### exemplo de aquivo
+### exemplo de arquivo
 
-   [newip.txt](https://raw.githubusercontent.com/hassegawa/AppHealthMonitor/refs/heads/main/newip.txt)
+   [no repo](https://github.com/hassegawa/AppHealthMonitor/blob/main/newip.txt)
+
+   [raw newip.txt](https://raw.githubusercontent.com/hassegawa/AppHealthMonitor/refs/heads/main/newip.txt)
 
 ### ⚙️ Funcionamento da Lógica
 
