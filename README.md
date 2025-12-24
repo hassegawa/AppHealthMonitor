@@ -68,6 +68,10 @@ Use o código com cuidado.
 
 ```
 
+### exemplo de aquivo
+
+   [newip.txt](https://raw.githubusercontent.com/hassegawa/AppHealthMonitor/refs/heads/main/newip.txt)
+
 ### ⚙️ Funcionamento da Lógica
 
   * Monitoramento: Ao chamar tick(), a lib testa a URL http://{IP}:{PORTA}/health.
